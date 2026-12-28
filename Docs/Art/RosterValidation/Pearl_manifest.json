@@ -1,0 +1,403 @@
+{
+  "source": "Blender/Source/Characters/CHR_Granny_Pearl.blend",
+  "boneCount": 43,
+  "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Eye_L",
+    "Lid_L",
+    "Brow_L",
+    "Eye_R",
+    "Lid_R",
+    "Brow_R",
+    "Jaw",
+    "Hair_Bun",
+    "Shoulder_L",
+    "UpperArm_L",
+    "LowerArm_L",
+    "Hand_L",
+    "Fingers_L",
+    "Thumb_L",
+    "Shoulder_R",
+    "UpperArm_R",
+    "LowerArm_R",
+    "Hand_R",
+    "Fingers_R",
+    "Thumb_R",
+    "Thigh_L",
+    "Shin_L",
+    "Foot_L",
+    "Thigh_R",
+    "Shin_R",
+    "Foot_R",
+    "Skirt_Front",
+    "Skirt_Back",
+    "Skirt_L",
+    "Skirt_R",
+    "Walker_Root",
+    "Caster_L",
+    "Wheel_L",
+    "Rocket_L",
+    "Caster_R",
+    "Wheel_R",
+    "Rocket_R"
+  ],
+  "sockets": [
+    "Slipper_Socket_L",
+    "Hand_Socket_L",
+    "FX_Exhaust_L",
+    "Slipper_Socket_R",
+    "Hand_Socket_R",
+    "FX_Exhaust_R"
+  ],
+  "meshes": [
+    {
+      "name": "CHR_Granny",
+      "triangles": 36816,
+      "dimensionsMetres": [
+        0.7260000109672546,
+        0.6388800144195557,
+        1.6782499551773071
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "maxInfluences": 4
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905670166015625,
+        0.21391630172729492
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "maxInfluences": 1
+    },
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "dimensionsMetres": [
+        0.8720000386238098,
+        0.8269000053405762,
+        0.972000002861023
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "shapeKeys": [],
+      "maxInfluences": 1
+    }
+  ],
+  "animations": {
+    "Idle": {
+      "frames": [
+        0,
+        60
+      ],
+      "fps": 30,
+      "loop": true,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.940696716308622e-08
+    },
+    "Drive": {
+      "frames": [
+        0,
+        40
+      ],
+      "fps": 30,
+      "loop": true,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.971687092477304e-08
+    },
+    "TurnLeft": {
+      "frames": [
+        0,
+        30
+      ],
+      "fps": 30,
+      "loop": true,
+      "maxHandTargetErrorMetres": 3.332000937312528e-08,
+      "maxFootTargetErrorMetres": 8.972170467768863e-08
+    },
+    "TurnRight": {
+      "frames": [
+        0,
+        30
+      ],
+      "fps": 30,
+      "loop": true,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.971687092477304e-08
+    },
+    "Boost": {
+      "frames": [
+        0,
+        45
+      ],
+      "fps": 30,
+      "loop": true,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 6.664001874625056e-08
+    },
+    "HitReact": {
+      "frames": [
+        0,
+        26
+      ],
+      "fps": 30,
+      "loop": false,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.940696716308595e-08
+    },
+    "AttackLeft": {
+      "frames": [
+        0,
+        36
+      ],
+      "fps": 30,
+      "loop": false,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.9406967163086e-08
+    },
+    "AttackRight": {
+      "frames": [
+        0,
+        36
+      ],
+      "fps": 30,
+      "loop": false,
+      "maxHandTargetErrorMetres": 1.4901161193847656e-08,
+      "maxFootTargetErrorMetres": 8.9406967163086e-08
+    }
+  },
+  "humanReviewed": false,
+  "unityImported": false,
+  "notes": [
+    "Character draft approved by user; requested number-31 plate revision awaits in-game review.",
+    "Existing v3 locomotion/facial clips reused through exact bone and mesh paths.",
+    "Character cost includes all hat, necklace and earring geometry.",
+    "No new collision geometry; existing racer collider is retained."
+  ],
+  "previousSourceSha256": "4ea6a868fd48d98a30c5f6802b993b5771ced8ca60221e9613a36cbe54cbc004",
+  "facialActions": {
+    "Idle": {
+      "CHR_Granny": "Idle_CHR_Granny_Face",
+      "CHR_Granny_Face": "Idle_CHR_Granny_Face_Face"
+    },
+    "Drive": {
+      "CHR_Granny": "Drive_CHR_Granny_Face",
+      "CHR_Granny_Face": "Drive_CHR_Granny_Face_Face"
+    },
+    "TurnLeft": {
+      "CHR_Granny": "TurnLeft_CHR_Granny_Face",
+      "CHR_Granny_Face": "TurnLeft_CHR_Granny_Face_Face"
+    },
+    "TurnRight": {
+      "CHR_Granny": "TurnRight_CHR_Granny_Face",
+      "CHR_Granny_Face": "TurnRight_CHR_Granny_Face_Face"
+    },
+    "Boost": {
+      "CHR_Granny": "Boost_CHR_Granny_Face",
+      "CHR_Granny_Face": "Boost_CHR_Granny_Face_Face"
+    },
+    "HitReact": {
+      "CHR_Granny": "HitReact_CHR_Granny_Face",
+      "CHR_Granny_Face": "HitReact_CHR_Granny_Face_Face"
+    },
+    "AttackLeft": {
+      "CHR_Granny": "AttackLeft_CHR_Granny_Face",
+      "CHR_Granny_Face": "AttackLeft_CHR_Granny_Face_Face"
+    },
+    "AttackRight": {
+      "CHR_Granny": "AttackRight_CHR_Granny_Face",
+      "CHR_Granny_Face": "AttackRight_CHR_Granny_Face_Face"
+    },
+    "FacialReview": {
+      "CHR_Granny": "FacialReview_CHR_Granny_Face",
+      "CHR_Granny_Face": "FacialReview_CHR_Granny_Face_Face"
+    }
+  },
+  "textures": [
+    "GrannyPearl_Palette.png",
+    "POC_Palette.png"
+  ],
+  "expressions": [
+    "Determined",
+    "Delighted",
+    "Surprised",
+    "Annoyed"
+  ],
+  "eyeRadiusMetres": 0.028,
+  "clips": {
+    "Idle": {
+      "end": 60,
+      "loop": true
+    },
+    "Drive": {
+      "end": 40,
+      "loop": true
+    },
+    "TurnLeft": {
+      "end": 30,
+      "loop": true
+    },
+    "TurnRight": {
+      "end": 30,
+      "loop": true
+    },
+    "Boost": {
+      "end": 45,
+      "loop": true
+    },
+    "HitReact": {
+      "end": 26,
+      "loop": false
+    },
+    "AttackLeft": {
+      "end": 36,
+      "loop": false
+    },
+    "AttackRight": {
+      "end": 36,
+      "loop": false
+    },
+    "FacialReview": {
+      "end": 240,
+      "loop": true
+    }
+  },
+  "assetId": "CHR_Granny_Pearl",
+  "displayName": "Pearl \"Railgrip\"",
+  "role": "Handling / defensive",
+  "export": "Blender/Exports/Granny_Pearl.fbx",
+  "basedOn": "Blender/Source/Characters/CHR_Granny_Expression_v3.blend",
+  "changes": {
+    "removedVertices": 3388,
+    "addedVertices": 3378,
+    "accessoryTriangles": 6596,
+    "walkerPlate": {
+      "number": "31",
+      "previousNumber": "07",
+      "removedVertices": 86,
+      "removedTriangles": 168,
+      "addedTriangles": 224,
+      "bone": "Walker_Root",
+      "glyphUv": [
+        0.9375,
+        0.0625
+      ],
+      "strokes": [
+        {
+          "startXZ": [
+            -0.067,
+            0.78
+          ],
+          "endXZ": [
+            -0.023,
+            0.78
+          ]
+        },
+        {
+          "startXZ": [
+            -0.067,
+            0.7465
+          ],
+          "endXZ": [
+            -0.023,
+            0.7465
+          ]
+        },
+        {
+          "startXZ": [
+            -0.067,
+            0.713
+          ],
+          "endXZ": [
+            -0.023,
+            0.713
+          ]
+        },
+        {
+          "startXZ": [
+            -0.023,
+            0.713
+          ],
+          "endXZ": [
+            -0.023,
+            0.78
+          ]
+        },
+        {
+          "startXZ": [
+            0.027,
+            0.765
+          ],
+          "endXZ": [
+            0.043,
+            0.78
+          ]
+        },
+        {
+          "startXZ": [
+            0.043,
+            0.713
+          ],
+          "endXZ": [
+            0.043,
+            0.78
+          ]
+        },
+        {
+          "startXZ": [
+            0.026,
+            0.713
+          ],
+          "endXZ": [
+            0.061,
+            0.713
+          ]
+        }
+      ]
+    }
+  },
+  "characterTriangles": 44616,
+  "materials": [
+    "MAT_GrannyPearl_Palette",
+    "MAT_POC_Palette"
+  ],
+  "scale": 1.0,
+  "validated": false,
+  "plateNumber": 31,
+  "artDirection": "Lavender broad-brim sunhat, ivory camelia and pearl necklace, narrow violet long cardigan; v3 cartoon face.",
+  "rigRestMatricesUnchanged": true,
+  "exportIncludesAnimations": false,
+  "characterArtApprovedByUser": true
+}

@@ -77,7 +77,8 @@ namespace GrannyRacer.UI
             Time.timeScale = 1; Time.captureFramerate = Fps;
             QualitySettings.vSyncCount = 0; Application.targetFrameRate = Fps;
             race = FindAnyObjectByType<RaceController>();
-            walker = FindAnyObjectByType<ArcadeWalkerController>();
+            walker = race.Racers[race.PlayerIndex];
+            if (race.State == RaceState.Selecting) race.ConfirmCharacterSelection();
             var road = GameObject.Find("Generated Road").GetComponent<MeshFilter>();
             var vertices = road.sharedMesh.vertices;
             points = new Vector3[vertices.Length / 2];

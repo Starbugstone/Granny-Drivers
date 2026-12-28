@@ -1,0 +1,239 @@
+{
+  "total": "57",
+  "passed": "55",
+  "failed": "2",
+  "skipped": "0",
+  "inconclusive": "0",
+  "duration": "329,3809114",
+  "source": "Logs/test-results-playmode-20261003-120917.xml",
+  "tests": [
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.ArcadeSpeedLapUsesBoostHeatAndFinishesUnderSixtySeconds",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.BoostPanelAcceleratesAForwardRacerAndRestartClearsIt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.DrivewayBranchRejoinsTheSameOrderedCheckpointSequence",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.EntireRoadAndSidewalksHaveGroundIncludingTheClosingSeam",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.ExpectedGateRejectsBackwardEntryAndAcceptsAForwardJump",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.LawnSlowsTheRacerAndABoostCanCarryItAcross",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.MapleGardensHasContinuousPavementAndAPlayableOrderedLap",
+      "result": "Failed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.PhysicalControllerCanCompleteAnOrderedLapOnTheGeneratedCircuit",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.SchoolRunHasContinuousPavementAndAPlayableOrderedLap",
+      "result": "Failed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.AiNavigatesMapleGardens",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.AiNavigatesSchoolRun",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.BlockedAiRecoversWithoutGrantingCheckpointProgress",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ControllerSelectsAndStartsWithoutMouse",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.FinishedOpponentStaysStoppedAfterPause",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ItemsCannotBeUsedBeforeGoAndRestartClearsInventory",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.SelectionReservesTheChosenGrannyAndEveryModelKeepsFacialAnimation",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ThreeAiRacersCompleteAnOrderedLapAndUseCollectedItems",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.WoolHitsAnUnshieldedRacerButUmbrellaBlocksTheNextTrap",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.GrannyFacialAnimationTests.ImportedGrannyDrivesFacialMeshesAndEyeBonesInTheDemoScene",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.NeighborhoodPresentationTests.BakedBlenderPropsAnimateAndPauseWithTheRace",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.NeighborhoodPresentationTests.ControllerCanOpenChooseAndLoadATrackWithoutAMouse",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.NeighborhoodPresentationTests.RaceAudioDistinguishesLaunchGateLapFinishAndPausesLoops",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.NeighborhoodPresentationTests.TourLoadsSelectedTrackFromPauseAndRejectsInvalidDestinations",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.HoldingDProducesPositiveSteer",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.HoldingSProducesBrake",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.HoldingUpArrowProducesThrottle",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.HoldingWProducesThrottle",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.LeftShiftProducesOneJumpPress",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PlayerRacerInputTests.ThrottleAndSteerReadTogether",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocCompletionTests.BlenderSceneryPreservesItsImportedUpAxis",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocCompletionTests.FallingBelowTheCourseRecoversToTheLastCheckpoint",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocCompletionTests.PauseFreezesCountdownAndResumesIt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocCompletionTests.ThreeOrderedLapsFinishAndCanRestartWithoutReloading",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocCompletionTests.TuningUsesAnIndependentCopyAndRestoresTheAsset",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.AnimatedModelRemainsAtMetreScale",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.AnimatedModelRemainsUpright",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.BoostHeatAndSkidEffectsAreWiredToRigSockets",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.CameraUsesClosePocFraming",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.DriveAnimationMovesLegsFasterWithRacerSpeed",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.IdleAnimationMovesTheGrannyRig",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.ManualResetRestoresTheLatestResetPose",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.MergedModelSlippersAndVoiceAreWiredIntoTheRacer",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.OrderedCheckpointsAdvanceRaceAndUpdateReset",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.PocSceneTests.RacerAndRaceControllerSpawnConfigured",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.RaceStartPlayModeTests.HoldingThrottleTooEarlyProducesWheelspinAndSmoke",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.RaceStartPlayModeTests.PressingInsidePerfectWindowProducesTurboAndRocketEffects",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.BoostingActuallyEmitsParticlesAtAVisibleSize",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.BrakingAndSteeringAtSpeedStartsASkid",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.BurnoutSlowsTheBoostedRacerAndFreshSlippersRestoreBoost",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.DriftingPaintsSkidRibbonsThatFadeAwayAfterTheDrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.JumpButtonAddsAControlledUpwardImpulse",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.ReleasingAChargedDriftGrantsASpeedBoost",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.TheHopArmsTheDriftAndTheLandingStartsIt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.ThrottleAcceleratesTheWalkerForward",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.WalkerCoastsDownWithNoThrottle",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.WalkerColliderIsFrictionless",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.WalkerDriveTests.WalkerSettlesOnTopOfTheRoadNotBeneathIt",
+      "result": "Passed"
+    }
+  ]
+}

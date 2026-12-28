@@ -13,7 +13,8 @@ namespace GrannyRacer.Input
             bool reset,
             bool pause,
             bool leftAttack,
-            bool rightAttack)
+            bool rightAttack,
+            bool useItem = false)
         {
             Throttle = throttle;
             Brake = brake;
@@ -26,6 +27,7 @@ namespace GrannyRacer.Input
             Pause = pause;
             LeftAttack = leftAttack;
             RightAttack = rightAttack;
+            UseItem = useItem;
         }
 
         public float Throttle { get; }
@@ -41,5 +43,6 @@ namespace GrannyRacer.Input
         public bool Pause { get; }
         public bool LeftAttack { get; }
         public bool RightAttack { get; }
+        public bool UseItem { get; }
     }
 }

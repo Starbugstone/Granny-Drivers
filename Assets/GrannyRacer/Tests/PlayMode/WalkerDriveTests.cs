@@ -196,10 +196,12 @@ namespace GrannyRacer.Tests.PlayMode
         {
             yield return LoadPocScene();
 
-            body.linearVelocity = racer.transform.forward * 10f;
             Press(keyboard.sKey);
             Press(keyboard.dKey);
             yield return null;
+            // Establish the speed after input has reached Update. A slow render frame can
+            // otherwise run several braking steps before this test observes the skid.
+            body.linearVelocity = racer.transform.forward * (racer.Handling.skidMinimumSpeed + 4f);
             yield return new WaitForFixedUpdate();
 
             Assert.That(racer.IsSkidding, Is.True,

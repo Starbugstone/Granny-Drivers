@@ -1,0 +1,67 @@
+{
+  "source": "CHR_Dot_Quickstep.blend",
+  "unitScale": 1.0,
+  "objects": [
+    {
+      "name": "VEH_Walker",
+      "triangles": 7840,
+      "dimensions": [
+        0.872,
+        0.8269,
+        0.972
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny",
+      "triangles": 29732,
+      "dimensions": [
+        0.6833,
+        0.5061,
+        1.4939
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensions": [
+        0.2451,
+        0.1191,
+        0.2139
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Dot_Accessories",
+      "triangles": 7366,
+      "dimensions": [
+        0.598,
+        0.4659,
+        0.8511
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    }
+  ],
+  "triangles": 52738,
+  "errors": [],
+  "warnings": [],
+  "technicalPass": true,
+  "humanReviewed": false
+}

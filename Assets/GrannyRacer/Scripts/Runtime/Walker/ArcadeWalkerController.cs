@@ -41,6 +41,27 @@ namespace GrannyRacer.Walker
         public void ConfigureOffRoad(LayerMask layers) => offRoadLayers = layers;
 
         public float Speed => body == null ? 0f : body.linearVelocity.magnitude;
+        public Vector3 Velocity => body == null ? Vector3.zero : body.linearVelocity;
+        public bool CanDrive => canDrive;
+        public Transform VisualRoot => visualRoot;
+        public IRacerInputSource InputSource => inputSource;
+        private float itemSlowRemaining;
+        private float itemProtectionRemaining;
+        private float pendingItemSlow;
+        public float ItemSlowRemaining => itemSlowRemaining;
+        public float ItemProtectionRemaining => itemProtectionRemaining;
+
+        public void SetInputSource(IRacerInputSource source) => inputSource = source;
+
+        public bool TryApplyItemSlow(float seconds)
+        {
+            if (!canDrive || itemProtectionRemaining > 0f || seconds <= 0f) return false;
+            itemSlowRemaining = Mathf.Min(seconds, 2f);
+            itemProtectionRemaining = itemSlowRemaining + 1.5f;
+            pendingItemSlow = .62f;
+            wobbleRemaining = handling == null ? 0f : handling.wobbleDuration;
+            return true;
+        }
         public bool IsGrounded => grounded;
         public bool IsJumping => !grounded || jumpPresentationRemaining > 0f;
         public bool IsSkidding { get; private set; }
@@ -167,7 +188,7 @@ namespace GrannyRacer.Walker
 
         private void Update()
         {
-            input = inputSource.Sample();
+            input = inputSource == null ? default : inputSource.Sample();
             BoostPressedThisFrame = canDrive && input.BoostPressed;
             SteeringInput = input.Steer;
             if (canDrive && input.JumpPressed && handling != null)
@@ -215,6 +236,16 @@ namespace GrannyRacer.Walker
             if (handling == null)
             {
                 return;
+            }
+
+            itemSlowRemaining = Mathf.Max(0f, itemSlowRemaining - Time.fixedDeltaTime);
+            itemProtectionRemaining = Mathf.Max(0f, itemProtectionRemaining - Time.fixedDeltaTime);
+            if (pendingItemSlow > 0f)
+            {
+                var velocityBeforeHit = body.linearVelocity;
+                body.linearVelocity = new Vector3(velocityBeforeHit.x * pendingItemSlow,
+                    velocityBeforeHit.y, velocityBeforeHit.z * pendingItemSlow);
+                pendingItemSlow = 0f;
             }
 
             if (canDrive)
@@ -325,6 +356,11 @@ namespace GrannyRacer.Walker
                 speedLimit = Mathf.Min(speedLimit, stats.MaximumSpeed * heatSettings.burnoutSpeedScale);
                 deceleration = heatSettings.burnoutDeceleration;
             }
+            if (itemSlowRemaining > 0f)
+            {
+                speedLimit = Mathf.Min(speedLimit, stats.MaximumSpeed * .62f);
+                deceleration = handling.braking;
+            }
             if (forwardSpeed > speedLimit && driveInput >= 0f)
                 body.AddForce(-transform.forward * Mathf.Min(deceleration,
                     (forwardSpeed - speedLimit) / Time.fixedDeltaTime), ForceMode.Acceleration);
@@ -421,6 +457,9 @@ namespace GrannyRacer.Walker
 
         public void ResetToSpawn()
         {
+            itemSlowRemaining = 0f;
+            pendingItemSlow = 0f;
+            itemProtectionRemaining = 2f;
             trackBoostRemaining = 0f;
             pendingTrackBoost = 0f;
             overturnedSeconds = 0f;

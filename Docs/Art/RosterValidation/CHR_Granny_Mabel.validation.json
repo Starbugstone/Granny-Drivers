@@ -1,0 +1,67 @@
+{
+  "source": "CHR_Granny_Mabel.blend",
+  "unitScale": 1.0,
+  "objects": [
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "dimensions": [
+        0.872,
+        0.8269,
+        0.972
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny",
+      "triangles": 36936,
+      "dimensions": [
+        0.6833,
+        0.6966,
+        1.5634
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensions": [
+        0.2451,
+        0.1191,
+        0.2139
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Mabel_RacingScarf",
+      "triangles": 216,
+      "dimensions": [
+        0.275,
+        0.539,
+        0.151
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    }
+  ],
+  "triangles": 52736,
+  "errors": [],
+  "warnings": [],
+  "technicalPass": true,
+  "humanReviewed": false
+}

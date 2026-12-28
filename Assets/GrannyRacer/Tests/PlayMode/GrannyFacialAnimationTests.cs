@@ -15,7 +15,9 @@ namespace GrannyRacer.Tests.PlayMode
             Time.timeScale = 1;
             yield return SceneManager.LoadSceneAsync("Circuit_SuburbSquare");
             yield return null;
-            var walker = Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var session = Object.FindAnyObjectByType<GrannyRacer.Racing.GrannyRaceSession>();
+            session.ApplySelection(0);
+            var walker = Object.FindAnyObjectByType<GrannyRacer.Racing.RaceController>().Racers[0];
             walker.GetComponent<WalkerPresentation>().enabled = false;
             var animator = walker.GetComponentInChildren<Animator>();
             var face = animator.transform.Find("CHR_Granny_Face").GetComponent<SkinnedMeshRenderer>();

@@ -24,12 +24,12 @@ not full-game scope — they return as soon as the POC playtest is passed.
 | Item | Playbook | Why deferred |
 |---|---|---|
 | Combat — directional elbow/shove | §14, milestone 4 | Needs handling to be settled first. An attack tuned against physics that later change is wasted work. Input is reserved in the action map. |
-| AI racers | §16, milestone 6 | Needs a finished racing line and a stable controller. `IRacerInputSource` ([D-05](DECISIONS.md#d-05--two-forward-compatibility-constraints-are-honoured-from-the-start)) is the seam it plugs into. |
+| Further AI behaviors | §16, milestone 6 | Three demo opponents are now authorized by D-24. Shortcut planning, charged drift tactics and adaptive difficulty remain follow-up work. |
 | Real terrain and environment | §17, milestone 7 | The greybox answers the layout question. Art on an unproven layout is throwaway work. |
 | Characters, animation, final audio | §18–§22, milestone 8 | Playbook §31.1 — no full art until movement is promising. |
-| Items and pickups | §29.3 | Not needed to judge the core loop. |
+| Expanded item roster | §29.3 | D-24 authorizes three demo items and one held slot per granny. Additional items remain deferred. |
 | Menus, settings, pause | §21.5, milestone 5 | Partially in POC scope as a results/restart flow only. Full menu tree deferred. |
-| Three additional racers | §10.1 | Race systems are already written for N racers. |
+| Racers beyond the four-granny cast | §10.1 | D-24 authorizes Agnes, Mabel, Dot and Pearl. A larger cast remains deferred. |
 
 ---
 

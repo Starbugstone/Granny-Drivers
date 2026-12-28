@@ -1,0 +1,14 @@
+{
+  "technicalPass": true,
+  "changedMeshesOutsidePlate": [],
+  "raceNumber": "12",
+  "preservedMeshes": [
+    "CHR_Granny",
+    "CHR_Granny_Face",
+    "CHR_Mabel_RacingScarf",
+    "PRP_PreviewSlipper_L",
+    "PRP_PreviewSlipper_R",
+    "VEH_Walker"
+  ],
+  "humanReviewed": false
+}

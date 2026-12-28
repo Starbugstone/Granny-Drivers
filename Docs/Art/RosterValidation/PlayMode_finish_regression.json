@@ -1,0 +1,15 @@
+{
+  "total": "1",
+  "passed": "1",
+  "failed": "0",
+  "skipped": "0",
+  "inconclusive": "0",
+  "duration": "5,1904421",
+  "source": "Logs/test-results-playmode-20261003-122754.xml",
+  "tests": [
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.FinishedOpponentStaysStoppedAfterPause",
+      "result": "Passed"
+    }
+  ]
+}

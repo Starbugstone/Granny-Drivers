@@ -636,3 +636,39 @@ The broad Git whitespace check reported generated formatting such as
 line endings in exported reports. Those authored artifacts were preserved. The separate
 handwritten C#, Python and Markdown check passed with CRLF endings allowed. Game content
 hashes were unchanged during consolidation; human handling/art/audio acceptance is still pending.
+
+
+---
+
+## D-24 — Four selectable grannies, racing AI and one-slot items
+
+**Date:** 2026-10-03
+**Status:** Explicit owner request; draft art reviewed with number correction; human gameplay acceptance pending
+
+Scope review (§31.6): three opponents, character choice and tactical items improve the
+demo race loop. The earlier POC is not a human-accepted alpha. Functional item geometry
+can remain placeholder, but the owner requested distinct granny models. Maintenance is
+bounded by shared input/physics, the existing generated track route and one animation rig.
+This moves four-granny AI and three items into the authorized demo scope; it does not
+authorize networking, a larger cast, expanded combat or progression.
+
+The owner approved Agnes “All-Rounder”, Mabel “Leadfoot”, Dot “Quickstep” and Pearl
+“Railgrip” in the existing cartoon style. They reviewed the actual three new Blender
+previews and requested different walker numbers. Agnes keeps 07; Mabel 12, Dot 23 and Pearl 31
+are physical mesh glyphs and follow character identity. Three agents authored isolated
+art drafts; only the primary agent edited the repository working copy. Original .blend
+sources and Unity metadata were preserved.
+
+Character selection assigns one profile to the player and all three remaining profiles to
+AI. Acceleration, grip and maximum-speed multipliers apply equally to either controller.
+The AI uses normal physics, predictive steering/braking, local lane/obstacle selection,
+heat management, bounded errors and checkpoint recovery. No rubber-banding is applied.
+
+The owner explicitly specified one held item per granny, Mario Kart style. An occupied
+slot rejects further pickups. Tea boost, one-hit umbrella and wool trap use a shared
+inventory/effect system and identical pickup odds. F/controller LB uses the item. Advanced
+shoves, AI drifts/shortcuts, extra items and final item art remain deferred.
+
+The three existing neighborhood scenes are configured through Unity editor APIs; the
+legacy solo POC remains available. Complete behavior, tuning, art measurements, controls,
+validation and limitations are documented in [AI_RACERS.md](AI_RACERS.md).

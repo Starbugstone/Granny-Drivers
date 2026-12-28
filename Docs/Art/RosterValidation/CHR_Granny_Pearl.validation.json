@@ -1,0 +1,53 @@
+{
+  "source": "CHR_Granny_Pearl.blend",
+  "unitScale": 1.0,
+  "objects": [
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "dimensions": [
+        0.872,
+        0.8269,
+        0.972
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny",
+      "triangles": 36816,
+      "dimensions": [
+        0.726,
+        0.6389,
+        1.6782
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensions": [
+        0.2451,
+        0.1191,
+        0.2139
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0
+    }
+  ],
+  "triangles": 52400,
+  "errors": [],
+  "warnings": [],
+  "technicalPass": true,
+  "humanReviewed": false
+}

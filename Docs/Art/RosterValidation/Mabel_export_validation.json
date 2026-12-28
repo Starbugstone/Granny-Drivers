@@ -1,0 +1,175 @@
+{
+  "raceNumber": "12",
+  "technicalPass": true,
+  "humanReviewed": false,
+  "unityImported": false,
+  "bones": 43,
+  "exactSourceBoneRestMatch": true,
+  "maximumExportBoneRestMatrixDelta": 0,
+  "maximumExportSocketMatrixDelta": 0,
+  "sourcePackedPaletteMatchesExport": true,
+  "maximumSourceFacialShapeDelta": 0,
+  "maximumGeometryDeltaMetres": 2.9389684641500935e-07,
+  "sourceActionsRetained": [
+    "AttackLeft",
+    "AttackLeft_CHR_Granny_Face",
+    "AttackLeft_CHR_Granny_Face_Face",
+    "AttackRight",
+    "AttackRight_CHR_Granny_Face",
+    "AttackRight_CHR_Granny_Face_Face",
+    "Boost",
+    "Boost_CHR_Granny_Face",
+    "Boost_CHR_Granny_Face_Face",
+    "Drive",
+    "Drive_CHR_Granny_Face",
+    "Drive_CHR_Granny_Face_Face",
+    "FacialReview",
+    "FacialReview_CHR_Granny_Face",
+    "FacialReview_CHR_Granny_Face_Face",
+    "HitReact",
+    "HitReact_CHR_Granny_Face",
+    "HitReact_CHR_Granny_Face_Face",
+    "Idle",
+    "Idle_CHR_Granny_Face",
+    "Idle_CHR_Granny_Face_Face",
+    "TurnLeft",
+    "TurnLeft_CHR_Granny_Face",
+    "TurnLeft_CHR_Granny_Face_Face",
+    "TurnRight",
+    "TurnRight_CHR_Granny_Face",
+    "TurnRight_CHR_Granny_Face_Face"
+  ],
+  "meshes": [
+    {
+      "name": "CHR_Granny",
+      "triangles": 36936,
+      "dimensionsMetres": [
+        0.6833127737045288,
+        0.6966339945793152,
+        1.5634324550628662
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0,
+      "maxInfluences": 4,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "invalidNormals": 0,
+      "maximumGeometryDeltaMetres": 2.9389684641500935e-07
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905661225318909,
+        0.21391642093658447
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "uvLayers": 1,
+      "invalidWeights": 0,
+      "maxInfluences": 1,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "invalidNormals": 0,
+      "maximumGeometryDeltaMetres": 2.3888378564151935e-07
+    },
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "dimensionsMetres": [
+        0.8719999194145203,
+        0.8269001841545105,
+        0.9720001220703125
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "shapeKeys": [],
+      "uvLayers": 1,
+      "invalidWeights": 0,
+      "maxInfluences": 1,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "invalidNormals": 0,
+      "maximumGeometryDeltaMetres": 1.8907454091277032e-07
+    },
+    {
+      "name": "CHR_Mabel_RacingScarf",
+      "triangles": 216,
+      "dimensionsMetres": [
+        0.2750000059604645,
+        0.5389999151229858,
+        0.1509997844696045
+      ],
+      "materials": [
+        "MAT_GrannyMabel_Palette"
+      ],
+      "shapeKeys": [],
+      "uvLayers": 1,
+      "invalidWeights": 0,
+      "maxInfluences": 1,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "invalidNormals": 0,
+      "maximumGeometryDeltaMetres": 2.4073563054116676e-07
+    }
+  ],
+  "textures": [
+    {
+      "name": "GrannyMabel_Palette",
+      "size": [
+        1024,
+        1024
+      ],
+      "file": "GrannyMabel_Palette.png",
+      "present": true
+    },
+    {
+      "name": "GrannyMabel_Palette.001",
+      "size": [
+        1024,
+        1024
+      ],
+      "file": "GrannyMabel_Palette.png",
+      "present": true
+    },
+    {
+      "name": "POC_Palette",
+      "size": [
+        256,
+        256
+      ],
+      "file": "POC_Palette.png",
+      "present": true
+    }
+  ],
+  "combinedCharacterTriangles": 44952,
+  "errors": [],
+  "warnings": [],
+  "limitation": "Blender FBX round trip validates geometry and bindings; Unity importer and gameplay checks pending."
+}

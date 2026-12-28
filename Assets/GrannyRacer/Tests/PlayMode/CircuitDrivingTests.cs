@@ -20,6 +20,8 @@ namespace GrannyRacer.Tests.PlayMode
             Time.timeScale = 1;
             yield return SceneManager.LoadSceneAsync("Circuit_SuburbSquare");
             yield return new WaitForFixedUpdate();
+            Object.FindAnyObjectByType<GrannyRaceSession>().ApplySelection(0);
+            Object.FindAnyObjectByType<RaceController>().ConfirmCharacterSelection();
         }
         [UnityTearDown] public IEnumerator Cleanup()
         {
@@ -66,7 +68,7 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator ExpectedGateRejectsBackwardEntryAndAcceptsAForwardJump()
         {
             var race=Object.FindAnyObjectByType<RaceController>();
-            var walker=Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var walker=race.Racers[race.PlayerIndex];
             var body=walker.GetComponent<Rigidbody>();
             RaceCheckpoint gate=null;
             foreach(var candidate in Object.FindObjectsByType<RaceCheckpoint>()) if(candidate.Index==1)gate=candidate;
@@ -88,7 +90,7 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator BoostPanelAcceleratesAForwardRacerAndRestartClearsIt()
         {
             var race=Object.FindAnyObjectByType<RaceController>();
-            var walker=Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var walker=race.Racers[race.PlayerIndex];
             var body=walker.GetComponent<Rigidbody>();
             var pad=Object.FindAnyObjectByType<TrackBoostPad>();
             Assert.That(pad,Is.Not.Null);
@@ -108,7 +110,7 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator LawnSlowsTheRacerAndABoostCanCarryItAcross()
         {
             var race=Object.FindAnyObjectByType<RaceController>();
-            var walker=Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var walker=race.Racers[race.PlayerIndex];
             var body=walker.GetComponent<Rigidbody>();
             while(race.State==RaceState.Countdown)yield return null;
             var cruise = walker.Stats.MaximumSpeed;
@@ -125,6 +127,9 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator MapleGardensHasContinuousPavementAndAPlayableOrderedLap()
         {
             yield return SceneManager.LoadSceneAsync("Circuit_MapleGardens");
+            yield return null; // Let the new scene's roster finish Start before choosing.
+            Object.FindAnyObjectByType<GrannyRaceSession>().ApplySelection(0);
+            Object.FindAnyObjectByType<RaceController>().ConfirmCharacterSelection();
             yield return new WaitForFixedUpdate();
             yield return EntireRoadAndSidewalksHaveGroundIncludingTheClosingSeam();
             yield return DriveLap(false);
@@ -133,6 +138,9 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator SchoolRunHasContinuousPavementAndAPlayableOrderedLap()
         {
             yield return SceneManager.LoadSceneAsync("Circuit_SchoolRun");
+            yield return null;
+            Object.FindAnyObjectByType<GrannyRaceSession>().ApplySelection(0);
+            Object.FindAnyObjectByType<RaceController>().ConfirmCharacterSelection();
             yield return new WaitForFixedUpdate();
             yield return EntireRoadAndSidewalksHaveGroundIncludingTheClosingSeam();
             yield return DriveLap(false);
@@ -143,7 +151,7 @@ namespace GrannyRacer.Tests.PlayMode
         {
             pad = InputSystem.AddDevice<Gamepad>();
             var race = Object.FindAnyObjectByType<RaceController>();
-            var walker = Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var walker = race.Racers[race.PlayerIndex];
             var body = walker.GetComponent<Rigidbody>();
             var vertices = GameObject.Find("Generated Road").GetComponent<MeshFilter>().sharedMesh.vertices;
             var points = new Vector3[vertices.Length / 2];
@@ -172,7 +180,10 @@ namespace GrannyRacer.Tests.PlayMode
         {
             pad = InputSystem.AddDevice<Gamepad>();
             var race = Object.FindAnyObjectByType<RaceController>();
-            var walker = Object.FindAnyObjectByType<ArcadeWalkerController>();
+            // This slow geometry probe measures pavement/shortcut continuity. Traffic and
+            // racing-speed collisions are covered by FourGrannyRaceTests and the arcade lap.
+            for (var i = 1; i < race.RacerCount; i++) race.Racers[i].gameObject.SetActive(false);
+            var walker = race.Racers[race.PlayerIndex];
             var vertices = GameObject.Find("Generated Road").GetComponent<MeshFilter>().sharedMesh.vertices;
             var points = new Vector3[vertices.Length / 2];
             for (var i = 0; i < points.Length; i++) points[i] = (vertices[i*2] + vertices[i*2+1]) * .5f;

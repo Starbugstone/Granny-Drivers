@@ -21,7 +21,9 @@ fallback, so the current POC remains compatible.
 4. When the character-selection screen is implemented, keep its chosen profile reference and
    call `ArcadeWalkerController.ApplyProfile(chosenProfile)` before the countdown/reset.
 
-The roster UI, persistence, portraits, and additional finished granny models are deferred.
-They should consume these profile assets rather than introduce granny-specific controllers.
+The four-granny selection UI, portraits and shared-rig character variants now consume these
+profiles. The three unselected grannies become AI opponents. See [AI_RACERS.md](AI_RACERS.md)
+for the roster, stats, one-slot items, AI behavior and setup. Selection persists for the
+application session; saving a preference to disk remains deferred.
 
 Human playtesting is still required to decide whether each profile feels distinct and fair.

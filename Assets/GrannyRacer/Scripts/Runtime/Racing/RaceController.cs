@@ -11,7 +11,8 @@ namespace GrannyRacer.Racing
         Countdown,
         Racing,
         Finished,
-        Paused
+        Paused,
+        Selecting
     }
 
     [DefaultExecutionOrder(-900)]
@@ -25,6 +26,32 @@ namespace GrannyRacer.Racing
         [SerializeField, Min(2)] private int checkpointCount = 8;
         [SerializeField, Min(1)] private int lapTarget = 3;
         [SerializeField, Min(0f)] private float countdownDuration = 3f;
+        [SerializeField] private TrackDefinition track;
+        [SerializeField] private bool requireCharacterSelection;
+        private bool selectionConfirmed;
+        private float[] sectorFractions = Array.Empty<float>();
+        private int[] finishPlaces = Array.Empty<int>();
+        private float[] finishTimes = Array.Empty<float>();
+        private int finishers;
+        public RaceRoute Route { get; private set; }
+        public ArcadeWalkerController[] Racers => racers;
+        public int PlayerIndex => playerRacerIndex;
+        public bool PlayerFinished => progressByRacer.Length > 0 && PlayerProgress.IsFinished;
+        public TrackDefinition Track => track;
+        public event Action RaceReset;
+        public void ConfigureRosterRace(TrackDefinition route, bool selection)
+        { track = route; requireCharacterSelection = selection; }
+        public void ConfirmCharacterSelection()
+        {
+            if (State != RaceState.Selecting) return;
+            selectionConfirmed = true;
+            StartRace();
+        }
+        public int GetExpectedCheckpoint(int index) => progressByRacer[index].ExpectedCheckpoint;
+        public int GetLastCheckpoint(int index) => progressByRacer[index].LastCheckpoint;
+        public bool HasFinished(int index) => progressByRacer.Length > index && progressByRacer[index].IsFinished;
+        public float GetFinishTime(int index) => finishTimes[index];
+        public int GetPosition(int index) => RacePositionMath.GetPosition(index, progressByRacer, sectorFractions, finishPlaces);
 
         [Header("Race start")]
         [Tooltip("The perfect window ends as this number appears on the countdown.")]
@@ -52,7 +79,7 @@ namespace GrannyRacer.Racing
         public bool ExternalMenuOpen { get; set; }
         public int CurrentLap => progressByRacer.Length == 0 ? 1 : Mathf.Min(PlayerProgress.CompletedLaps + 1, lapTarget);
         public int LapTarget => lapTarget;
-        public int Position => RacePositionMath.GetPosition(playerRacerIndex, progressByRacer);
+        public int Position => GetPosition(playerRacerIndex);
         public int RacerCount => racers.Length;
         public float CountdownRemaining => countdownRemaining;
         public bool IsWrongWay { get; private set; }
@@ -82,7 +109,15 @@ namespace GrannyRacer.Racing
 
         private void Awake()
         {
+            if (track != null) Route = new RaceRoute(track.Waypoints);
             StartRace();
+        }
+
+        private void FixedUpdate()
+        {
+            if (Route == null || !IsInitialized || State != RaceState.Racing) return;
+            for (var i = 0; i < racers.Length; i++)
+                sectorFractions[i] = Route.SectorFraction(racers[i].transform.position, progressByRacer[i].LastCheckpoint);
         }
 
         private void Update()
@@ -92,7 +127,7 @@ namespace GrannyRacer.Racing
             {
                 var input = playerInput.Sample();
                 throttle = input.Throttle;
-                if (input.Pause) TogglePause();
+                if (input.Pause && State != RaceState.Selecting) TogglePause();
                 if (State == RaceState.Finished && !ExternalMenuOpen && (input.BoostPressed || input.Reset))
                 {
                     RestartScene();
@@ -133,6 +168,10 @@ namespace GrannyRacer.Racing
             ValidateConfiguration();
             Time.timeScale = 1f;
             progressByRacer = new RaceProgress[racers.Length];
+            sectorFractions = new float[racers.Length];
+            finishPlaces = new int[racers.Length];
+            finishTimes = new float[racers.Length];
+            finishers = 0;
             for (var i = 0; i < racers.Length; i++)
             {
                 progressByRacer[i] = new RaceProgress(checkpointCount, lapTarget);
@@ -151,10 +190,11 @@ namespace GrannyRacer.Racing
             StartOutcome = RaceStartOutcome.None;
             startFeedbackRemaining = 0f;
             raceStart.Reset();
-            State = RaceState.Countdown;
+            State = requireCharacterSelection && !selectionConfirmed ? RaceState.Selecting : RaceState.Countdown;
             expectedTrackDirection = startForwards[playerRacerIndex].normalized;
             SetAllCanDrive(false);
             IsInitialized = true;
+            RaceReset?.Invoke();
         }
 
         public bool TryPassCheckpoint(int index, Transform checkpoint, ArcadeWalkerController racer, Transform safeReset = null)
@@ -173,9 +213,16 @@ namespace GrannyRacer.Racing
             }
             if (progressByRacer[racerIndex].IsFinished)
             {
+                finishPlaces[racerIndex] = ++finishers;
+                finishTimes[racerIndex] = raceElapsed;
                 racers[racerIndex].SetCanDrive(false);
-                if (racerIndex == playerRacerIndex) FinishTime = raceElapsed;
-                if (HaveAllRacersFinished()) State = RaceState.Finished;
+                if (racerIndex == playerRacerIndex)
+                {
+                    FinishTime = raceElapsed;
+                    State = RaceState.Finished;
+                    SetAllCanDrive(false);
+                }
+                else if (HaveAllRacersFinished()) State = RaceState.Finished;
             }
             else if (racerIndex == playerRacerIndex)
             {
@@ -187,6 +234,7 @@ namespace GrannyRacer.Racing
 
         public void TogglePause()
         {
+            if (State == RaceState.Selecting || State == RaceState.Finished) return;
             if (State == RaceState.Paused)
             {
                 State = stateBeforePause;
@@ -219,7 +267,8 @@ namespace GrannyRacer.Racing
 
         private void SetAllCanDrive(bool canDrive)
         {
-            for (var i = 0; i < racers.Length; i++) racers[i].SetCanDrive(canDrive);
+            for (var i = 0; i < racers.Length; i++)
+                racers[i].SetCanDrive(canDrive && !progressByRacer[i].IsFinished);
         }
 
         private bool HaveAllRacersFinished()

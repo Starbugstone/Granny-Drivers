@@ -73,7 +73,7 @@ namespace GrannyRacer.UI
 
         private void OnGUI()
         {
-            if (walker == null || race == null) return;
+            if (walker == null || race == null || race.State == RaceState.Selecting) return;
             EnsureStyles();
             var oldMatrix = GUI.matrix;
             var scale = Mathf.Min(Screen.width / 1280f, Screen.height / 720f);
@@ -84,7 +84,7 @@ namespace GrannyRacer.UI
             GUI.Label(new Rect(42, 67, 285, 28), race.CircuitName, small);
             Panel(new Rect(962, 24, 294, 84));
             GUI.Label(new Rect(980, 32, 255, 32), $"LAP {race.CurrentLap} / {race.LapTarget}", heading);
-            GUI.Label(new Rect(980, 68, 180, 28), $"{race.ElapsedTime:0.0}s   •   SOLO RUN", small);
+            GUI.Label(new Rect(980, 68, 180, 28), $"{race.ElapsedTime:0.0}s   •   {race.Position} / {race.RacerCount}", small);
             if (GUI.Button(new Rect(1167, 67, 74, 27), "Pause")) race.TogglePause();
             DrawTelemetry();
             if (walker.IsTrackBoostActive) Banner("ROCKET STRIP BOOST!", teal, 225);

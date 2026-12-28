@@ -1,0 +1,55 @@
+{
+  "total": "11",
+  "passed": "11",
+  "failed": "0",
+  "skipped": "0",
+  "inconclusive": "0",
+  "duration": "171,008458",
+  "source": "Logs/test-results-playmode-20261003-121830.xml",
+  "tests": [
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.MapleGardensHasContinuousPavementAndAPlayableOrderedLap",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.CircuitDrivingTests.SchoolRunHasContinuousPavementAndAPlayableOrderedLap",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.AiNavigatesMapleGardens",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.AiNavigatesSchoolRun",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.BlockedAiRecoversWithoutGrantingCheckpointProgress",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ControllerSelectsAndStartsWithoutMouse",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.FinishedOpponentStaysStoppedAfterPause",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ItemsCannotBeUsedBeforeGoAndRestartClearsInventory",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.SelectionReservesTheChosenGrannyAndEveryModelKeepsFacialAnimation",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.ThreeAiRacersCompleteAnOrderedLapAndUseCollectedItems",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.PlayMode.FourGrannyRaceTests.WoolHitsAnUnshieldedRacerButUmbrellaBlocksTheNextTrap",
+      "result": "Passed"
+    }
+  ]
+}

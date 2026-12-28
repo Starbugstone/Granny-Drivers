@@ -15,6 +15,7 @@ namespace GrannyRacer.Input
         private InputAction pause;
         private InputAction leftAttack;
         private InputAction rightAttack;
+        private InputAction useItem;
 
         public RacerInputState Sample()
         {
@@ -29,7 +30,8 @@ namespace GrannyRacer.Input
                 reset.WasPressedThisFrame(),
                 pause.WasPressedThisFrame(),
                 leftAttack.WasPressedThisFrame(),
-                rightAttack.WasPressedThisFrame());
+                rightAttack.WasPressedThisFrame(),
+                useItem.WasPressedThisFrame());
         }
 
         private void Awake()
@@ -60,6 +62,7 @@ namespace GrannyRacer.Input
             pause = CreateButton("Pause", "<Keyboard>/escape", "<Gamepad>/start");
             leftAttack = CreateButton("Left Attack (Reserved)", "<Keyboard>/q", "<Gamepad>/buttonWest");
             rightAttack = CreateButton("Right Attack (Reserved)", "<Keyboard>/e", "<Gamepad>/buttonEast");
+            useItem = CreateButton("Use Item", "<Keyboard>/f", "<Gamepad>/leftShoulder");
         }
 
         private void OnEnable()

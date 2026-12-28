@@ -1,0 +1,347 @@
+{
+  "assetId": "CHR_Granny_Pearl",
+  "source": "Blender/Source/Characters/CHR_Granny_Pearl.blend",
+  "export": "Blender/Exports/Granny_Pearl.fbx",
+  "plateNumber": 31,
+  "walkerOutsidePlateUnchanged": true,
+  "characterMatchesPreviousSavedDraft": true,
+  "originalSourceUnchanged": true,
+  "sourceRigRestMatrixMaxDelta": 0.0,
+  "fbxRigRestMatrixMaxDelta": 8.106231689453125e-06,
+  "boneCount": 43,
+  "sourceMeshes": [
+    {
+      "name": "CHR_Granny",
+      "triangles": 36816,
+      "vertices": 18716,
+      "dimensionsMetres": [
+        0.7260000109672546,
+        0.6388800144195557,
+        1.6782499551773071
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "maxInfluences": 4,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 80,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "vertices": 4223,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905670166015625,
+        0.21391630172729492
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 594,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "vertices": 4018,
+      "dimensionsMetres": [
+        0.8720000386238098,
+        0.8269000053405762,
+        0.972000002861023
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 0,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  ],
+  "fbxMeshes": [
+    {
+      "name": "CHR_Granny",
+      "triangles": 36816,
+      "vertices": 18716,
+      "dimensionsMetres": [
+        0.7260000109672546,
+        0.6388798952102661,
+        1.678249478340149
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "maxInfluences": 4,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 80,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "vertices": 4223,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905661225318909,
+        0.21391642093658447
+      ],
+      "materials": [
+        "MAT_GrannyPearl_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 594,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "VEH_Walker",
+      "triangles": 7784,
+      "vertices": 4018,
+      "dimensionsMetres": [
+        0.8719999194145203,
+        0.8269001841545105,
+        0.9720001220703125
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": [
+        "UVMap"
+      ],
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "boundaryEdges": 0,
+      "finiteGeometry": true,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  ],
+  "geometryMaxDeltaMetres": {
+    "VEH_Walker": 1.8907454091277032e-07,
+    "CHR_Granny": 3.075564904975181e-07,
+    "CHR_Granny_Face": 2.3888378564151935e-07
+  },
+  "characterTriangles": 44616,
+  "sourceTextures": [
+    {
+      "name": "GrannyPearl_Palette",
+      "path": "//../../Exports/GrannyPearl_Palette.png",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "GrannyPearl_Palette",
+      "path": "//../../Exports/GrannyPearl_Palette.png",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "POC_Palette",
+      "path": "//../../Exports/POC_Palette.png",
+      "dimensions": [
+        256,
+        256
+      ]
+    }
+  ],
+  "fbxTextures": [
+    {
+      "name": "GrannyPearl_Palette",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "exists": true
+    },
+    {
+      "name": "POC_Palette",
+      "dimensions": [
+        256,
+        256
+      ],
+      "exists": true
+    }
+  ],
+  "sharedAnimationSamples": [
+    {
+      "clip": "Idle",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6630191282762288
+    },
+    {
+      "clip": "Drive",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6630191282762288
+    },
+    {
+      "clip": "TurnLeft",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6617483689457768
+    },
+    {
+      "clip": "TurnRight",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6625155124646291
+    },
+    {
+      "clip": "Boost",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6598504745558063
+    },
+    {
+      "clip": "HitReact",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6630191282762288
+    },
+    {
+      "clip": "AttackLeft",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6634489402899624
+    },
+    {
+      "clip": "AttackRight",
+      "sampleCount": 3,
+      "maximumVertexDistanceMetres": 1.6630191282762288
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "technicalPass": true,
+  "humanReviewed": false,
+  "unityImported": false
+}

@@ -1,0 +1,438 @@
+{
+  "technicalPass": true,
+  "humanReviewed": true,
+  "numberCorrectionHumanReviewed": false,
+  "approvedCharacterGeometryUnchanged": true,
+  "sourceNumber23GeometrySamples": [
+    {
+      "digit": "2",
+      "segment": "a",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "b",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "c",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "2",
+      "segment": "d",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "e",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "f",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "2",
+      "segment": "g",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "a",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "b",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "c",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "d",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "e",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "3",
+      "segment": "f",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "3",
+      "segment": "g",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    }
+  ],
+  "importedNumber23GeometrySamples": [
+    {
+      "digit": "2",
+      "segment": "a",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "b",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "c",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "2",
+      "segment": "d",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "e",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "2",
+      "segment": "f",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "2",
+      "segment": "g",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "a",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "b",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "c",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "d",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    },
+    {
+      "digit": "3",
+      "segment": "e",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "3",
+      "segment": "f",
+      "darkGlyph": false,
+      "expectedDarkGlyph": false
+    },
+    {
+      "digit": "3",
+      "segment": "g",
+      "darkGlyph": true,
+      "expectedDarkGlyph": true
+    }
+  ],
+  "unityImported": false,
+  "errors": [],
+  "warnings": [],
+  "sourceRigMatchesV3Exactly": true,
+  "faceShapeGeometryMatchesV3Exactly": true,
+  "boneCount": 43,
+  "maxRestMatrixDeltaVsV3FBX": 0.0,
+  "characterTriangles": 44898,
+  "sourceMeshes": [
+    {
+      "name": "VEH_Walker",
+      "triangles": 7840,
+      "dimensionsMetres": [
+        0.8720000386238098,
+        0.8269000053405762,
+        0.972000002861023
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0
+    },
+    {
+      "name": "CHR_Granny",
+      "triangles": 29732,
+      "dimensionsMetres": [
+        0.6833127737045288,
+        0.5060709714889526,
+        1.4939483404159546
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "maxInfluences": 4,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0
+    },
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905670166015625,
+        0.21391630172729492
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0
+    },
+    {
+      "name": "CHR_Dot_Accessories",
+      "triangles": 7366,
+      "dimensionsMetres": [
+        0.5980000495910645,
+        0.46594542264938354,
+        0.851068377494812
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0
+    }
+  ],
+  "importedMeshes": [
+    {
+      "name": "CHR_Granny_Face",
+      "triangles": 7800,
+      "dimensionsMetres": [
+        0.24509039521217346,
+        0.11905661225318909,
+        0.21391642093658447
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed",
+        "Blink_L",
+        "Squint_L",
+        "Wide_L",
+        "Blink_R",
+        "Squint_R",
+        "Wide_R"
+      ],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0,
+      "sourceBoundsMaxDelta": 2.384185791015625e-07
+    },
+    {
+      "name": "VEH_Walker",
+      "triangles": 7840,
+      "dimensionsMetres": [
+        0.8719999194145203,
+        0.8269001841545105,
+        0.9720001220703125
+      ],
+      "materials": [
+        "MAT_POC_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0,
+      "sourceBoundsMaxDelta": 1.7881393432617188e-07
+    },
+    {
+      "name": "CHR_Dot_Accessories",
+      "triangles": 7366,
+      "dimensionsMetres": [
+        0.5980000495910645,
+        0.46594536304473877,
+        0.8510683178901672
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [],
+      "maxInfluences": 1,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0,
+      "sourceBoundsMaxDelta": 1.1920928955078125e-07
+    },
+    {
+      "name": "CHR_Granny",
+      "triangles": 29732,
+      "dimensionsMetres": [
+        0.6833127737045288,
+        0.5060710310935974,
+        1.493947982788086
+      ],
+      "materials": [
+        "MAT_Dot_Palette"
+      ],
+      "uvLayers": 1,
+      "shapeKeys": [
+        "Basis",
+        "Determined",
+        "Delighted",
+        "Surprised",
+        "Annoyed"
+      ],
+      "maxInfluences": 4,
+      "invalidWeights": 0,
+      "inconsistentWindingEdges": 0,
+      "degenerateFaces": 0,
+      "nonFiniteVertices": 0,
+      "sourceBoundsMaxDelta": 2.253800630569458e-07
+    }
+  ],
+  "sourceAnimationPoseChecks": [
+    {
+      "clip": "Drive",
+      "frame": 10,
+      "nonFiniteVertices": 0
+    },
+    {
+      "clip": "TurnLeft",
+      "frame": 15,
+      "nonFiniteVertices": 0
+    },
+    {
+      "clip": "Boost",
+      "frame": 22,
+      "nonFiniteVertices": 0
+    },
+    {
+      "clip": "HitReact",
+      "frame": 10,
+      "nonFiniteVertices": 0
+    },
+    {
+      "clip": "AttackLeft",
+      "frame": 18,
+      "nonFiniteVertices": 0
+    },
+    {
+      "clip": "AttackRight",
+      "frame": 18,
+      "nonFiniteVertices": 0
+    }
+  ],
+  "textures": [
+    {
+      "image": "Dot_Palette",
+      "file": "Dot_Palette.png",
+      "exists": true,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "image": "POC_Palette",
+      "file": "POC_Palette.png",
+      "exists": true,
+      "size": [
+        256,
+        256
+      ]
+    }
+  ],
+  "limitations": [
+    "Pose samples only establish finite deformation; in-game visual intersections and shared Unity animation bindings need Unity review.",
+    "User approved character draft before the requested number23 correction; correction review and in-game acceptance remain outstanding."
+  ]
+}

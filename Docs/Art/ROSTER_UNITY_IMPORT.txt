@@ -1,0 +1,18 @@
+agnes CHR_Granny: triangles=36936, bones=43, blendshapes=4, materials=1, bounds=(0.01, 0.01, 0.02)
+agnes CHR_Granny_Face: triangles=7800, bones=43, blendshapes=10, materials=1, bounds=(0.00, 0.00, 0.00)
+agnes VEH_Walker: triangles=7728, bones=43, blendshapes=0, materials=1, bounds=(0.01, 0.01, 0.01)
+agnes total imported triangles=52464; model=Assets/GrannyRacer/Art/Imported/Models/Granny/Granny_Walker.fbx
+mabel CHR_Granny: triangles=36936, bones=43, blendshapes=4, materials=1, bounds=(0.01, 0.01, 0.02)
+mabel CHR_Granny_Face: triangles=7800, bones=43, blendshapes=10, materials=1, bounds=(0.00, 0.00, 0.00)
+mabel CHR_Mabel_RacingScarf: triangles=216, bones=43, blendshapes=0, materials=1, bounds=(0.00, 0.01, 0.00)
+mabel VEH_Walker: triangles=7784, bones=43, blendshapes=0, materials=1, bounds=(0.01, 0.01, 0.01)
+mabel total imported triangles=52736; model=Assets/GrannyRacer/Art/Characters/Roster/Mabel/Granny_Mabel.fbx
+dot CHR_Dot_Accessories: triangles=7366, bones=43, blendshapes=0, materials=1, bounds=(0.01, 0.00, 0.01)
+dot CHR_Granny: triangles=29732, bones=43, blendshapes=4, materials=1, bounds=(0.01, 0.01, 0.01)
+dot CHR_Granny_Face: triangles=7800, bones=43, blendshapes=10, materials=1, bounds=(0.00, 0.00, 0.00)
+dot VEH_Walker: triangles=7840, bones=43, blendshapes=0, materials=1, bounds=(0.01, 0.01, 0.01)
+dot total imported triangles=52738; model=Assets/GrannyRacer/Art/Characters/Roster/Dot/CHR_Dot_Quickstep.fbx
+pearl CHR_Granny: triangles=36816, bones=43, blendshapes=4, materials=1, bounds=(0.01, 0.01, 0.02)
+pearl CHR_Granny_Face: triangles=7800, bones=43, blendshapes=10, materials=1, bounds=(0.00, 0.00, 0.00)
+pearl VEH_Walker: triangles=7784, bones=43, blendshapes=0, materials=1, bounds=(0.01, 0.01, 0.01)
+pearl total imported triangles=52400; model=Assets/GrannyRacer/Art/Characters/Roster/Pearl/Granny_Pearl.fbx

@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-03",
+  "build": {
+    "result": "Succeeded",
+    "exitCode": 0,
+    "reportedErrors": 1,
+    "reportedWarnings": 1,
+    "executable": "Builds/Windows-Development/GrannyRacer.exe",
+    "log": "Logs/unity-build-development-20261003-122228.log",
+    "recoveredWorkerError": [
+      "Out of memory.",
+      "Connectivity with IL Post Processor runner cannot be established yet. Retrying.IL Post Processor runner process failed to start"
+    ],
+    "warning": "Access token is empty. Native symbols will not be uploaded for this build. Please make sure you are signed in to the Unity Cloud."
+  },
+  "builtPlayerSmoke": {
+    "exitCode": 0,
+    "managedExceptionsFound": false,
+    "log": "Logs/roster-player-review.log",
+    "evidence": "Docs/Art/Previews/Roster/Unity/complete.json",
+    "screenshots": [
+      "Selection.png",
+      "agnes_Unity.png",
+      "mabel_Unity.png",
+      "dot_Unity.png",
+      "pearl_Unity.png",
+      "RaceStart.png"
+    ]
+  },
+  "humanPlaytested": false
+}

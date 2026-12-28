@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc3e4e31f2ab015488e4c608c75b06d7, type: 3}
+  m_Name: FourGrannies
+  m_EditorClassIdentifier: GrannyRacer.Runtime::GrannyRacer.Racing.GrannyRoster
+  grannies:
+  - {fileID: 11400000, guid: 3a857d298dec58a4d8c1ff99cdf18f50, type: 2}
+  - {fileID: 11400000, guid: 76c375b64dcdded42b56dac528e8d5c4, type: 2}
+  - {fileID: 11400000, guid: aa82f9e205d427946bd14cf8a7ecdf25, type: 2}
+  - {fileID: 11400000, guid: d6f5e170696223b4f94f2e1d0ce89603, type: 2}

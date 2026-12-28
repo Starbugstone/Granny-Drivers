@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4faa186581ece484f812e79aafb153c4, type: 3}
+  m_Name: Granny_agnes
+  m_EditorClassIdentifier: GrannyRacer.Runtime::GrannyRacer.Walker.GrannyRacerProfile
+  displayName: "Agnes \u2018All-Rounder\u2019"
+  characterId: agnes
+  speciality: BALANCED
+  description: Steady hands. Strong tea. Ready for anything.
+  colour: {r: 0.9, g: 0.4, b: 0.6, a: 1}
+  model: {fileID: 919132149155446097, guid: 01e249f6c83e9c645b1126b24736fb09, type: 3}
+  portrait: {fileID: 2800000, guid: 5392059294c4cf44682c04de2cb3df64, type: 3}
+  raceNumber: 7
+  personality:
+    aggression: 0.5
+    riskTolerance: 0.5
+    heatCeiling: 0.8
+    obstacleCaution: 0.6
+    defensiveness: 0.5
+    overtakeBias: 0.5
+    errorRate: 0.08
+    decisionInterval: 0.18
+    pace: 0.98
+  acceleration: 1
+  adherence: 1
+  maximumSpeed: 1

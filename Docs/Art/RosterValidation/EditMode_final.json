@@ -1,0 +1,519 @@
+{
+  "total": "127",
+  "passed": "127",
+  "failed": "0",
+  "skipped": "0",
+  "inconclusive": "0",
+  "duration": "2,9711727",
+  "source": "Logs/test-results-editmode-20261003-122703.xml",
+  "tests": [
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.AiSavesItemsUntilAnAppropriateOpportunity",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.ArcDistanceWrapsAndSectorProgressCannotSkipGates",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.BrakingPreviewSlowsBeforeTightCorner",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.CoolingHasHysteresisAndBurnoutAlwaysWins",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.EverySelectionAssignsExactlyFourDifferentGrannies",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.FullSlotRejectsPickupWithoutReplacingHeldItem",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.PositionUsesSectorFractionAndPermanentFinishOrder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.AiRaceTests.ShieldBlocksOnceAndResetClearsEveryItemState",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(-0.3f,0.2f,8,True)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(0.3f,-0.2f,-8,False)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(0.3f,0.8f,8,False)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(-0.8f,-0.3f,8,False)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(0,0.1f,0,False)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CheckpointCrossingTests.OnlyForwardPlaneCrossingsCount(0,0.1f,1,True)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.ClearanceAccountsForTheWholeAssetAndTheOppositeRoad",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RecipeBuildsUseTheirOwnPersistentMeshFolder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsCrossingRoute",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsDuplicateClosingPointBeforeSplineGeneration",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsInvalidWidth(float.NaN)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsInvalidWidth(float.PositiveInfinity)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsInvalidWidth(2)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsMissingFinishCheckpoint",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.RejectsUnsupportedElevationInsteadOfLeavingFloatingLots",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.ShortcutCannotSkipARequiredGate",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitBuilderTests.SquarePresetProducesAnOrderedClosedRoadWithSpaceToBrake",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.CheckpointInsideShortcutAndMissingFinishAreRejectedWithoutMutation",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.DeletionKeepsShortcutMouthsOnTheSamePhysicalPoints(1)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.DeletionKeepsShortcutMouthsOnTheSamePhysicalPoints(7)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.DeletionKeepsShortcutMouthsOnTheSamePhysicalPoints(19)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertAtSeamThenDeleteRestoresTheEntireAuthoredRoute",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertionKeepsBothShortcutMouthsOnTheSamePhysicalPoints(0)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertionKeepsBothShortcutMouthsOnTheSamePhysicalPoints(5)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertionKeepsBothShortcutMouthsOnTheSamePhysicalPoints(7)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertionKeepsBothShortcutMouthsOnTheSamePhysicalPoints(10)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InsertionKeepsBothShortcutMouthsOnTheSamePhysicalPoints(19)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InvalidPointEditsLeaveRecipeUnchanged(float.NaN)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InvalidPointEditsLeaveRecipeUnchanged(float.PositiveInfinity)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InvalidPointEditsLeaveRecipeUnchanged(5)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.InvalidPointEditsLeaveRecipeUnchanged(19)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.LastFourCheckpointsCannotBeRemovedOrDisabled",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.NeighborhoodTemplatesAreValidWithTheInstalledDefaultPalette(False)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.NeighborhoodTemplatesAreValidWithTheInstalledDefaultPalette(True)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.PositionEditsStayPlanarAndPreserveOtherRoutePoints",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.ProtectedPointDeletionLeavesRecipeUnchanged(0)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.ProtectedPointDeletionLeavesRecipeUnchanged(5)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.ProtectedPointDeletionLeavesRecipeUnchanged(10)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.UndoRedoRestoresTopologyAndShortcutReferencesTogether",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.CircuitRouteEditingTests.UnsavedRecipeCannotModifyGeneratedAssetsOrBuildSettings",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.AirborneTimeKeepsAnEngagedDriftButBanksNoCharge",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.ChargeClimbsThroughRedYellowThenBlue",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.CounterSteeringChargesSlowerThanSteeringIntoTheDrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.DroppingBelowTheMinimumSpeedEndsTheDrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.EachTierReleasesAStrongerBoost",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.GroundContactDuringTakeOffIsNotALanding",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.HoppingTooSlowDoesNotArmADrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.LandingStraightAndStayingStraightGivesUpOnTheDrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.LandingStraightStillEngagesIfTheStickTurnsInWithinTheWindow",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.ReleasingBeforeRedGivesNoBoost",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.ReleasingTheButtonInTheAirCancelsTheArmedHop",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.ResetClearsArmedHopsDriftsAndBoosts",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.SteeringTheOtherWayMidDriftDoesNotFlipTheCommittedDirection",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.TheBoostIsHandedOutOnceAndThenExpires",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.TheDriftEngagesOnLandingInTheDirectionSteeredThen",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.TheDriftLineRampsInRatherThanSnapping",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DriftModelTests.TheHopArmsTheDriftButDoesNotStartIt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.DrivewayGeometryTests.GardenPathTrianglesNeverCoverTheAsphalt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GrannyRacerStatsTests.BalancedProfilePreservesBaseHandling",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GrannyRacerStatsTests.NegativeRuntimeMultipliersCannotInvertPhysics",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GrannyRacerStatsTests.ProfileChangesEveryRelevantPartOfTheDrivingLoop",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GreyboxTrackGeometryTests.RoadEdgesStraddleTheWaypointByHalfItsWidth",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GreyboxTrackGeometryTests.RoadRibbonClosesTheLoop",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.GreyboxTrackGeometryTests.RoadTrianglesFaceUpwards",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.NeighborhoodLayoutTests.DoglegRoutesHaveContinuousValidatedRoadsAndOrderedSectors(False,6)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.NeighborhoodLayoutTests.DoglegRoutesHaveContinuousValidatedRoadsAndOrderedSectors(True,8)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.ProjectConventionsTests.EveryAssetFolderIsUnderARecognisedTopLevelFolder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.ProjectConventionsTests.GameAssetsLiveUnderGrannyRacerFolder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.ProjectConventionsTests.NoScriptsSitDirectlyInAssetsRoot",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.CheckpointsAreOrderedAndEvenlySpread",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.LapIsLongEnoughToSeparateItsCorners",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.RouteContainsACornerTooTightToTakeAtTopSpeed",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.RouteOffersAWideStraightABottleneckAndRealElevation",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.ShortcutIsShorterThanTheRoadItBypassesAndSkipsNoCheckpoint",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.QuietSundayLayoutTests.ShortcutMouthsLandOnTheAuthoredControlPoints",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceProgressTests.CheckpointsMustBeCrossedInOrder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceProgressTests.LapCompletesOnlyAfterFullOrderedLoop",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceProgressTests.PositionMathSupportsMultipleRacers",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceProgressTests.RaceFinishesAtConfiguredLapTarget",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.AnEarlyRevCannotBeErasedByReleasingAndTryingAgain",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.FirstThrottlePressSelectsTheExpectedStart(2.76f,Skid)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.FirstThrottlePressSelectsTheExpectedStart(2.75f,Turbo)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.FirstThrottlePressSelectsTheExpectedStart(2.01f,Turbo)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.FirstThrottlePressSelectsTheExpectedStart(2.0f,Boost)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.FirstThrottlePressSelectsTheExpectedStart(0.1f,Boost)",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.NoThrottleAtGoMeansNoStartEffect",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.RaceStartModelTests.ReleasingBeforeGoCancelsTheReward",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.APoolAlwaysHasAtLeastOneRibbon",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.ARibbonIsRecycledOnceItsFadeHasElapsed",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.EachSkidGetsItsOwnRibbon",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.OneSkidDrawsIntoOneRibbon",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.ReleasingWithNothingActiveIsHarmless",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.ResetReturnsEveryRibbonToTheFreePool",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.RibbonsAreRecycledOldestReleaseFirst",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SkidMarkPoolTests.TheRibbonBeingDrawnIntoIsNeverRecycled",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SlipperHeatModelTests.BoostingAccumulatesDeterministicHeat",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SlipperHeatModelTests.BurnoutKeepsHeatUntilReplacementCompletes",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SlipperHeatModelTests.ContextTapsShortenReplacement",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.SlipperHeatModelTests.CoolingWaitsForDelayThenReducesHeat",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackDefinitionTests.ClosedSplineWrapsAtOne",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.ARingOfEvenlySpacedPointsIsLeftAlone",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.CoincidentControlPointsDoNotProduceInvalidPositions",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.ControlPointIndicesStayInLapOrder",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.EveryControlPointSurvivesAtItsReportedIndex",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.GeneratedPointsAreNeverCheckpoints",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.NoFacetTurnsSharplyEnoughToReadAsACorner",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.NoGapExceedsTheRequestedSpacing",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.NonPositiveBudgetsAreRejected",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.TooFewControlPointsIsRejected",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.TrackLayoutBuilderTests.WidthsStayWithinTheAuthoredRange",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.BrakeBecomesGentlerReverseInputWhenStopped",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.CounterSteeringRunsNearlyStraightWithoutEndingTheDrift",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.DriftSteerHoldsItsLineAndCannotBeSteeredInsideOut",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.SkidRequiresSpeedBrakeAndSteeringTogether",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.SteeringIntoADriftBeatsCounteringIt",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.SteeringScale_DoesNotFallFurtherAboveTopSpeed",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.SteeringScale_IsFullAtRest",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.SteeringScale_ReachesConfiguredScaleAtTopSpeed",
+      "result": "Passed"
+    },
+    {
+      "name": "GrannyRacer.Tests.EditMode.WalkerHandlingMathTests.TheMinimumHoldFloorsAnOverpoweredCounterSteer",
+      "result": "Passed"
+    }
+  ]
+}

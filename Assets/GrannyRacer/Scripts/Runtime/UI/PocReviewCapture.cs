@@ -38,7 +38,8 @@ namespace GrannyRacer.UI
             Application.runInBackground = true;
             keyboard = InputSystem.AddDevice<Keyboard>("POC Review Keyboard");
             var race = FindAnyObjectByType<RaceController>();
-            var walker = FindAnyObjectByType<ArcadeWalkerController>();
+            var walker = race.Racers[race.PlayerIndex];
+            if (race.State == RaceState.Selecting) race.ConfirmCharacterSelection();
             yield return new WaitForSeconds(.6f);
             yield return Capture("01_countdown");
             while (race.State == RaceState.Countdown) yield return null;
@@ -81,7 +82,8 @@ namespace GrannyRacer.UI
                 if(!tour.Travel(destination))break;
                 while(UnityEngine.SceneManagement.SceneManager.GetActiveScene().path==previousScene)yield return null;
                 yield return null;
-                race=FindAnyObjectByType<RaceController>();walker=FindAnyObjectByType<ArcadeWalkerController>();
+                race=FindAnyObjectByType<RaceController>();walker=race.Racers[race.PlayerIndex];
+                if(race.State==RaceState.Selecting)race.ConfirmCharacterSelection();
                 yield return new WaitForSeconds(.5f);yield return Capture("tour_"+destination+"_countdown");
                 while(race.State==RaceState.Countdown)yield return null;
                 InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.W));yield return new WaitForSeconds(1.2f);

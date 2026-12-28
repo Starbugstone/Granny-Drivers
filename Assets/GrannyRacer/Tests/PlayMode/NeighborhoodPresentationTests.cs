@@ -14,7 +14,8 @@ namespace GrannyRacer.Tests.PlayMode
     {
         private Gamepad pad;
         [UnitySetUp] public IEnumerator Load()
-        { Time.timeScale=1;yield return SceneManager.LoadSceneAsync("Circuit_SchoolRun");yield return null; }
+        { Time.timeScale=1;yield return SceneManager.LoadSceneAsync("Circuit_SchoolRun");yield return null; Object.FindAnyObjectByType<GrannyRaceSession>().ApplySelection(0);
+            Object.FindAnyObjectByType<RaceController>().ConfirmCharacterSelection(); }
         [UnityTearDown] public IEnumerator Cleanup()
         { Time.timeScale=1;if(pad!=null)InputSystem.RemoveDevice(pad);pad=null;yield return null; }
         [UnityTest] public IEnumerator ControllerCanOpenChooseAndLoadATrackWithoutAMouse()
@@ -55,7 +56,7 @@ namespace GrannyRacer.Tests.PlayMode
         [UnityTest] public IEnumerator RaceAudioDistinguishesLaunchGateLapFinishAndPausesLoops()
         {
             var race=Object.FindAnyObjectByType<RaceController>();
-            var walker=Object.FindAnyObjectByType<ArcadeWalkerController>();
+            var walker=race.Racers[race.PlayerIndex];
             var audio=walker.GetComponent<ArcadeAudioPresentation>();
             Assert.That(audio,Is.Not.Null);
             while(race.State==RaceState.Countdown)yield return null;
@@ -90,7 +91,7 @@ namespace GrannyRacer.Tests.PlayMode
             Assert.That(SceneManager.GetActiveScene().name,Is.EqualTo("Circuit_MapleGardens"));
             Assert.That(Time.timeScale,Is.EqualTo(1));
             yield return null;
-            Assert.That(Object.FindAnyObjectByType<RaceController>().State,Is.EqualTo(RaceState.Countdown));
+            Assert.That(Object.FindAnyObjectByType<RaceController>().State,Is.EqualTo(RaceState.Selecting));
         }
     }
 }
