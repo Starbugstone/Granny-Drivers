@@ -48,9 +48,9 @@ namespace GrannyRacer.Editor
         }
 
         public static void CreateRaceScene(TrackDefinition track, string scenePath,
-            string roadMeshPath = null, System.Action<TrackDefinition> decorate = null)
+            string roadMeshPath = null, System.Action<TrackDefinition> decorate = null, bool promptToSave = true)
         {
-            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+            if (promptToSave && !Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             var handling = LoadOrCreate<WalkerHandlingSettings>(HandlingPath);
             var heat = LoadOrCreate<SlipperHeatSettings>(HeatPath);
@@ -76,7 +76,8 @@ namespace GrannyRacer.Editor
             if (decorate != null) decorate(track);
             else PocArtRefreshBuilder.Decorate(track);
 
-            EditorSceneManager.SaveScene(scene, scenePath);
+            if (!EditorSceneManager.SaveScene(scene, scenePath))
+                throw new System.IO.IOException("Could not save generated race scene: " + scenePath);
             if (roadMeshPath == null)
                 EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(scenePath, true) };
             AssetDatabase.SaveAssets();

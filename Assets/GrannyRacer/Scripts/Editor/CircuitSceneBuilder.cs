@@ -70,16 +70,19 @@ namespace GrannyRacer.Editor
             return "Assets/GrannyRacer/Scenes/Tracks/" + Path.GetFileName(OutputFolder(recipe)) + ".unity";
         }
 
-        public static void Build(CircuitRecipe recipe, string scenePath)
+        public static bool Build(CircuitRecipe recipe, string scenePath)
         {
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                throw new InvalidOperationException("Exit Play mode before building a circuit.");
+            var folder = OutputFolder(recipe);
             var points = CircuitLayout.Bake(recipe);
             ValidateAssets(recipe, points);
             var recipePath = AssetDatabase.GetAssetPath(recipe);
             var authoredExtras = recipe.extraAssets.Length;
             foreach (var layer in new[] { "Racer", "Track", "Trigger", "Decoration", "SoftObstacle" })
                 if (LayerMask.NameToLayer(layer) < 0) throw new InvalidOperationException("Missing project layer " + layer + ". Run the existing POC import/setup command first.");
-            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-            var folder = OutputFolder(recipe);
+            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return false;
+            AssetDatabase.SaveAssetIfDirty(recipe);
             EnsureFolder(folder);
             var trackPath = folder + "/Track.asset";
             var track = AssetDatabase.LoadAssetAtPath<TrackDefinition>(trackPath);
@@ -89,7 +92,7 @@ namespace GrannyRacer.Editor
                 recipe.drivewayShortcut ? mapping[recipe.shortcutStartControl] : -1,
                 recipe.drivewayShortcut ? mapping[recipe.shortcutEndControl] : -1, recipe.shortcutWidth);
             EditorUtility.SetDirty(track);
-            PocSceneBuilder.CreateRaceScene(track, scenePath, folder + "/Road.asset", t => Decorate(recipe, t, folder));
+            PocSceneBuilder.CreateRaceScene(track, scenePath, folder + "/Road.asset", t => Decorate(recipe, t, folder), false);
             // Preserve every existing scene, while making the requested circuit the playable build entry.
             var scenes = new List<EditorBuildSettingsScene> { new EditorBuildSettingsScene(scenePath, true) };
             foreach (var entry in EditorBuildSettings.scenes) if (entry.path != scenePath) scenes.Add(entry);
@@ -107,6 +110,7 @@ namespace GrannyRacer.Editor
                 humanReviewed = false
             }, true));
             Debug.Log($"[GrannyRacer] Circuit built: {scenePath}, {points.Length} samples, {TrackLayoutBuilder.MeasureLapLength(points):0} m. Human playtest pending.");
+            return true;
         }
 
         public static void ValidateAssets(CircuitRecipe recipe, TrackWaypoint[] points)

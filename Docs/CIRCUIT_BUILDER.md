@@ -16,7 +16,8 @@ in-game editor, online sharing, dynamic hazards and a campaign remain full-game 
 ## Open and race
 
 1. Open **Granny Racer → Circuit Builder → Open Builder**.
-2. Click **Create / open Suburb Square** to select the supplied recipe.
+2. Click **Open Suburb Square** to select the supplied recipe, or choose a template and
+   **New from template…** to create your own circuit.
 3. Click **Validate**, then **Build playable scene**. Save any current scene when Unity asks.
 4. Press **Play**. W/S or arrows accelerate/brake, A/D steer, Space boosts, Shift hops,
    R resets, Escape pauses, and F1 opens the existing handling lab. Controller bindings
@@ -28,11 +29,28 @@ Quiet Sunday keeps its separate scene, track definition and mesh assets.
 
 ## Shape a circuit
 
-Use **New circuit recipe…** to copy the current recipe into a new asset. In Scene view,
-move the numbered route handles, or expand **Control Points** in the builder to edit
-coordinates, road widths and checkpoint flags. Unity's list controls add, remove and
-reorder points. The route closes automatically: do not duplicate the first point at the end.
-Point zero is the finish; keep at least four checkpoints. Ctrl-Z restores recipe edits.
+Choose **Suburb Square**, **Maple Gardens** or **School Run**, then **New from template…**.
+Each new recipe starts with a closed route and the installed house/tree palette, ready to
+validate and build. **Duplicate recipe…** copies the selected recipe, including scenery,
+race settings and shortcuts. Both creation commands choose a unique asset path even if an
+existing filename is selected, preserving the original recipe and its generated assets.
+
+Click **Frame route** for a top-down Scene view. On the **Route** tab:
+
+1. Click a numbered point in Scene view, or use **Previous / Next** and the point index.
+2. Drag its position handle, or enter **Position (X / Z)**. Handles stay on Y = 0 and snap
+   to the chosen grid; set **Grid** to zero for free movement. Numeric coordinates are exact.
+3. Adjust **Road width** and **Checkpoint** for that point.
+4. Use **Insert point after** to split the following segment at its midpoint. This also
+   works on the last-to-first segment. The new point has interpolated width and is not a gate.
+5. Use **Delete point** to remove the selected point. The finish, active shortcut mouths,
+   minimum four route points and minimum four checkpoints are protected. Inserting or
+   deleting other points remaps shortcut indices to keep their mouths in place.
+
+The route closes automatically; do not duplicate the first point at the end. Point zero is
+the finish. Ctrl-Z / Ctrl-Y undo and redo route, settings and scenery edits. **Save recipe**
+writes edits without rebuilding; a successful build also saves the recipe. Selecting another
+recipe in the Project window switches the builder to that recipe.
 
 The supplied rounded corners illustrate how to use multiple points around a turn. Sharp
 single-point corners can fold the road and will be rejected. Keep the route planar (Y = 0),
@@ -41,23 +59,37 @@ spline, checks triangle winding, intersecting road/sidewalk outlines and corner 
 scene generation. This version intentionally rejects elevation because the lawns and lots
 share a flat plane.
 
-Rebuild after changing a recipe. Route handles show the control polygon; the built road
-shows the resampled result. Each saved recipe owns a generated folder identified by its
+The Scene view shows the dotted control polygon, cyan outlines of the actual resampled
+road and crossbars for the gates (green finish, yellow sectors). The preview updates after
+edits or Undo/Redo, displays lap distance and gate/sample counts, and reports invalid layout
+geometry before you build. It also notices recipe edits made in the regular Inspector.
+The orange dotted line identifies an enabled shortcut. **Validate** additionally checks
+all scenery footprints. A valid road preview alone does not certify scenery placement.
+
+Rebuild after changing a recipe. Each saved recipe owns a generated folder identified by its
 Unity GUID. Copying a recipe creates an independent track and scene. Rebuilding retains
 existing generated mesh GUIDs. Direct edits to the **generated scene** are overwritten;
 store intentional additions in the recipe's **Extra Assets** list.
 
+**Race & lots** contains the circuit title, lap count, seed, roadside spacing, arcade
+features and shortcut settings. **Open last built scene** opens the saved generated scene;
+it does not regenerate it. All authoring/build controls are disabled during Play mode.
+Cancelling Unity's scene-save prompt cancels the build without modifying generated assets
+or claiming success. The build asks about unsaved scenes once, before generation.
+
 ## Add more assets
 
-Expand **Palette**, add a row, drag an imported model or prefab from the Project window,
+On **Scenery**, expand **Palette**, add a row, drag an imported model or prefab from the Project window,
 and set its role, scale and rotation:
 
 - **House**, **Tree**, **Fence**, and **Street Furniture** enter the corresponding repeated
   roadside placement groups. The seed makes a layout repeatable.
 - **Landmark** assets are available for explicit placement rather than random repetition.
 
-Use **Place extra assets**, select a prefab/model and hold **Shift-click** in Scene view to
-place it on the one-metre ground grid. Turn placement mode off to move its orange handle.
+Enable **Paint extras (Shift-click)**, select a prefab/model and hold **Shift-click** in Scene
+view to place it on the chosen ground grid (one metre by default). Its renderer footprint is
+shown in green where placement is allowed and red over the road/sidewalk/shortcut clearance.
+Painting is blocked until the route preview is valid. Turn painting off to move an orange handle.
 Rotation, scale and position can also be edited in **Extra Assets**. Delete its list row to
 remove it. These placements survive rebuilds and are placed before automatic scenery.
 
@@ -72,6 +104,70 @@ Prefabs should contain static, opaque environment renderers and no runtime behav
 Asset placement wraps the imported hierarchy, preserving FBX axis conversion, and aligns
 its lowest renderer bound with the lawn. For new FBXs, review units, transforms, normals,
 materials and import settings using the documented Blender pipeline before adding them.
+
+## Circuit maker verification (2026-10-03)
+
+This extends D-19's demo authoring workflow; no new runtime systems, packages or art are
+required. Human milestone acceptance remains pending. The existing generated road and
+installed scenery are the review assets, so maintenance stays within the editor builder.
+Editor feedback consists of route outlines, gate markers, placement bounds and validation
+messages. Additional editor audio is deliberately deferred.
+
+Automated validation:
+
+- EditMode: **119/119 passed**, including 23 route-authoring cases for shortcut remapping,
+  finish/gate protection, seam insertion, Undo/Redo, invalid edits and template validation.
+  Final run: `Logs/test-results-editmode-20261003-012908.xml` and matching Unity log.
+- PlayMode: **48/48 passed**, no skips.
+  `Logs/test-results-playmode-20261003-011835.xml` and matching Unity log.
+- Windows development build: **Succeeded**, 0 errors, 1 warning, wrapper exit code 0.
+  Final run: `Logs/unity-build-development-20261003-012944.log`.
+- Git whitespace check passed for the changed tracked files.
+
+The Unity editor was opened for a technical UI check: all three tabs rendered, the route
+overlay displayed the 849 m / seven-gate default circuit, and the Validate button accepted
+its route and scenery. No editor exceptions were logged. This caught a missing Scene-view
+focus when framing from the Game tab; the focus call was added, the final EditMode run
+above passed, and framing from the Game tab was then rechecked in the reopened editor.
+These checks are not human usability, art or driving acceptance.
+
+The build warning was:
+
+```text
+Access token is empty. Native symbols will not be uploaded for this build. Please make sure you are signed in to the Unity Cloud.
+```
+
+The test/build logs also contain the existing licensing service message, without preventing
+compilation, testing or building:
+
+```text
+[Licensing::Module] Error: Access token is unavailable; failed to update
+```
+
+Manual review steps:
+
+1. Open the builder, create a new template recipe and frame the route.
+2. Move a point, change its width, insert/delete a point and undo/redo. Confirm the preview
+   follows and saving/reopening the recipe retains edits.
+3. Duplicate Suburb Square with its shortcut enabled. Insert a point before the shortcut;
+   confirm its mouths remain at the same locations. Attempt to delete a mouth or disable
+   the finish checkpoint; these edits must be prevented.
+4. Paint a house away from the road, then try painting over the road. Confirm the footprint
+   and placement refusal. Move/rotate an extra, save and rebuild; confirm it persists.
+5. Make a scene dirty, choose Build, then Cancel at the save prompt. Confirm no success
+   message or generated asset changes. Build again and save/discard when ready.
+6. Press Play and drive a complete lap, including the shortcut where enabled. Check gate
+   order, reset, surface contact and the selected lap count. Human handling, visual and
+   usability acceptance must be recorded separately.
+
+Known limits: planar routes; insertion is at the control-segment midpoint and can change
+corner shape, so the geometry validator may require moving the inserted point. The preview
+is an editor overlay; the playable scene updates on Build. Painting checks the race corridor,
+but authored extras may overlap each other. Raw list edits in Unity's default recipe
+Inspector bypass the builder's topology protections; use the Route tab for insert/delete.
+The existing in-game tour menu lists its three supplied circuits; custom circuits are
+playable by opening their generated scene or as the first enabled scene after a build.
+An in-game editor and publishing/sharing remain deferred in `FULL_GAME_BACKLOG.md`.
 
 ## Road and scenery construction
 
